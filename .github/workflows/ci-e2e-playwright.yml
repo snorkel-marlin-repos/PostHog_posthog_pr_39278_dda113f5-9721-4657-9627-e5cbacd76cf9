@@ -121,7 +121,7 @@ jobs:
 
             - name: Install pnpm
               if: needs.changes.outputs.shouldRun == 'true'
-              uses: pnpm/action-setup@a7487c7e89a18df4991f7f222e4898a00d66ddda # v4
+              uses: pnpm/action-setup@41ff72655975bd51cab0327fa583b6e92b6d3061 # v4
 
             - name: Set up Node.js
               if: needs.changes.outputs.shouldRun == 'true'
@@ -350,7 +350,7 @@ jobs:
 
             - name: Install pnpm
               if: needs.changes.outputs.shouldRun == 'true'
-              uses: pnpm/action-setup@a7487c7e89a18df4991f7f222e4898a00d66ddda # v4
+              uses: pnpm/action-setup@41ff72655975bd51cab0327fa583b6e92b6d3061 # v4
 
             - name: Set up Node.js
               if: needs.changes.outputs.shouldRun == 'true'
