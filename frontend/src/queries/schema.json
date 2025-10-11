@@ -1562,7 +1562,7 @@
                 }
             ]
         },
-        "AssistantNavigateUrls": {
+        "AssistantNavigateUrl": {
             "description": "Exact possible `urls` keys for the `navigate` tool.",
             "enum": [
                 "actions",
@@ -12446,8 +12446,7 @@
                 "TemporalIO",
                 "DoIt",
                 "LinkedinAds",
-                "RedditAds",
-                "TikTokAds"
+                "RedditAds"
             ],
             "type": "string"
         },
@@ -15261,8 +15260,7 @@
                 "meta-ads",
                 "clickup",
                 "reddit-ads",
-                "databricks",
-                "tiktok-ads"
+                "databricks"
             ],
             "type": "string"
         },
