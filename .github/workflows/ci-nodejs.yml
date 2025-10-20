@@ -62,7 +62,7 @@ jobs:
 
             - name: Set up Node.js
               if: needs.changes.outputs.nodejs == 'true'
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v6
               with:
                   node-version: 22.17.1
                   cache: pnpm
@@ -95,7 +95,7 @@ jobs:
 
             - name: Set up Node.js
               if: needs.changes.outputs.nodejs == 'true'
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v6
               with:
                   node-version: 22.17.1
                   cache: pnpm
@@ -203,7 +203,7 @@ jobs:
 
             - name: Set up Node.js
               if: needs.changes.outputs.nodejs == 'true'
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v6
               with:
                   node-version: 22.17.1
                   cache: pnpm
